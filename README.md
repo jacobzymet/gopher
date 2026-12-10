@@ -1,5 +1,8 @@
 # <img src="assets/browser-favicon.png" alt="" width="36" height="36"> Gopher
 
+> [!IMPORTANT]
+> Gopher is being replaced by [Nil Agent](https://github.com/Nulliance/nil).
+
 A local, lightweight, open source LLM harness for humanity.
 
 A more permissive alternative to [Open WebUI](https://github.com/open-webui/open-webui), with:
